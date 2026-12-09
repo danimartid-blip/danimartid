@@ -180,7 +180,7 @@ window.Navidad = (() => {
     $("nvPresupuesto").textContent = clp(presupuesto);
     $("nvGasto").textContent = clp(gasto);
     $("nvFalta").textContent = clp(falta);
-    $("nvFalta").className = "stat-value " + (falta < 0 ? "expense" : "income");
+    $("nvFalta").className = "stat-value nv-falta " + (falta < 0 ? "expense" : "income");
     const pct = presupuesto > 0 ? Math.min(100, Math.max(0, (gasto / presupuesto) * 100)) : 0;
     $("nvBarra").style.width = pct + "%";
     $("nvBarra").classList.toggle("nv-pasado", falta < 0);

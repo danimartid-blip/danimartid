@@ -1829,6 +1829,13 @@ select.native {
 .nv-tarjeta-pie { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
 .nv-tarjeta-ir { font-size: 26px; color: var(--text-muted); line-height: 1; }
 .nv-apagada { color: var(--text-muted); text-align: center; }
+/* En el celular nada puede empujar a lo ancho: los hijos de grid/flex y los
+   inputs parten con un ancho mínimo propio que se sale de la tarjeta. */
+#navidadPage, #navidadPage .card { max-width: 100%; overflow-x: hidden; }
+#navidadPage .grid-2 > *, #navidadPage input { min-width: 0; }
+.nv-falta { font-size: 30px; }
+.nv-resumen { margin-top: 12px; }
+.nv-monto-res { font-size: 17px; font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .nv-barra { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin: 14px 0 4px; }
 .nv-barra span { display: block; height: 100%; width: 0; background: var(--good); border-radius: 99px; transition: width .4s var(--ease); }
 .nv-barra span.nv-pasado { background: var(--critical); }

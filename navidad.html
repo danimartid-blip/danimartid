@@ -29,10 +29,11 @@
 
   <div id="content" hidden>
     <div class="card">
-      <div class="grid-3">
-        <div><div class="stat-label">Presupuesto</div><div class="stat-value" id="nvPresupuesto">$0</div></div>
-        <div><div class="stat-label">Gasto real</div><div class="stat-value" id="nvGasto">$0</div></div>
-        <div><div class="stat-label">Te falta</div><div class="stat-value" id="nvFalta">$0</div></div>
+      <div class="stat-label">Te falta</div>
+      <div class="stat-value nv-falta" id="nvFalta">$0</div>
+      <div class="grid-2 nv-resumen">
+        <div><div class="stat-label">Presupuesto</div><div class="nv-monto-res" id="nvPresupuesto">$0</div></div>
+        <div><div class="stat-label">Gasto real</div><div class="nv-monto-res" id="nvGasto">$0</div></div>
       </div>
       <div class="nv-barra" aria-hidden="true"><span id="nvBarra"></span></div>
       <div class="nv-notas" id="nvNotas"></div>
