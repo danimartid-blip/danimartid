@@ -4,6 +4,25 @@ window.APP_CONFIG = {
   CLIENT_ID: "410252619718-jog7oi0j0cubhfcr8kee8p28kq4g8b3u.apps.googleusercontent.com",
   SPREADSHEET_ID: "1mUcDhTdKOa23oQpVdkY0QXDVZdKI0IK5qZxg1C4E-Zg",
   SCOPES: "https://www.googleapis.com/auth/spreadsheets",
+
+  // Sección temporal de Navidad (navidad.html + tarjeta en el Dashboard).
+  // Solo se ve entre `desde` y `hasta`. Para apagarla antes: activa: false.
+  // Lee y escribe SOLO la pestaña `pestana`; no toca los cálculos del
+  // Dashboard, el presupuesto ni la conciliación.
+  NAVIDAD: {
+    activa: true,
+    desde: "2026-12-01",
+    hasta: "2027-01-06",
+    pestana: "Navidad 2026",
+  },
+};
+
+/** true si la sección Navidad tiene que mostrarse hoy. */
+window.navidadActiva = function () {
+  const n = window.APP_CONFIG.NAVIDAD;
+  if (!n || !n.activa) return false;
+  const hoy = new Date().toLocaleDateString("sv-SE"); // AAAA-MM-DD en hora local
+  return hoy >= n.desde && hoy <= n.hasta;
 };
 
 /** Unifica las etiquetas que solo difieren en mayúsculas o espacios sobrantes.

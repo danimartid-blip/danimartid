@@ -1816,3 +1816,55 @@ select.native {
   border-bottom: 2px solid var(--accent);
   transform: rotate(-45deg);
 }
+
+/* ---------- Navidad (sección TEMPORAL: navidad.html + tarjeta del Dashboard) ----------
+ * Se puede borrar este bloque entero en enero junto con js/navidad.js. */
+.nv-tarjeta {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  text-decoration: none; color: inherit;
+  border-left: 4px solid var(--expense);
+}
+.nv-tarjeta .stat-label::before { content: "🎄 "; }
+.nv-tarjeta-num { font-size: 18px; font-weight: 780; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.nv-tarjeta-pie { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+.nv-tarjeta-ir { font-size: 26px; color: var(--text-muted); line-height: 1; }
+.nv-apagada { color: var(--text-muted); text-align: center; }
+.nv-barra { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin: 14px 0 4px; }
+.nv-barra span { display: block; height: 100%; width: 0; background: var(--good); border-radius: 99px; transition: width .4s var(--ease); }
+.nv-barra span.nv-pasado { background: var(--critical); }
+.nv-notas p { font-size: 12.5px; color: var(--text-secondary); margin: 8px 0 0; line-height: 1.4; }
+.nv-cabecera { display: flex; justify-content: space-between; align-items: baseline; }
+.nv-pie { font-size: 12px; color: var(--text-muted); font-weight: 700; }
+.nv-ayuda { font-size: 12px; color: var(--text-muted); margin: -8px 0 10px; }
+.nv-vacio { font-size: 13px; color: var(--text-muted); }
+.nv-item { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--border); }
+.nv-item:first-child { border-top: none; }
+.nv-check {
+  flex: none; width: 26px; height: 26px; border-radius: 50%;
+  border: 2px solid var(--border-strong); background: var(--surface);
+  color: #fff; font-size: 14px; font-weight: 800; cursor: pointer; padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.nv-ok .nv-check { background: var(--good); border-color: var(--good); }
+.nv-cuerpo {
+  flex: 1; min-width: 0; text-align: left; background: none; border: none; padding: 0;
+  color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.nv-para { display: block; font-size: 14.5px; font-weight: 700; }
+.nv-regalo { display: block; font-size: 12px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nv-ok .nv-para { text-decoration: line-through; color: var(--text-muted); }
+.nv-monto { flex: none; font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.nv-de { display: block; font-size: 11px; font-weight: 600; color: var(--text-muted); }
+.nv-form { padding: 0 0 12px 36px; }
+.nv-form label:first-child { margin-top: 4px; }
+.nv-fila-form { display: flex; gap: 8px; align-items: center; }
+.nv-fila-form input { flex: 1; }
+.nv-botones { margin-top: 12px; flex-wrap: wrap; }
+.nv-quitar { color: var(--critical); }
+.nv-agregar { margin-top: 12px; width: 100%; }
+.nv-compra { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-top: 1px solid var(--border); }
+.nv-compra:first-child { border-top: none; }
+.nv-compra-txt { font-size: 13.5px; font-weight: 600; }
+.nv-compra-meta { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+.nv-compra-monto { flex: none; font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.nv-gris { color: var(--text-muted); }
